@@ -1,0 +1,109 @@
+﻿name,price_pkr,price_pao,unit_type,market_source,substitute,ingredient_name,urdu_name,category,last_updated
+chicken,680,170.0,kg,Local Poultry Shop / Mandi,chicken boneless,Chicken (with bone),مرغی,Meat & Poultry,2026-12-20
+chicken boneless,1100,275.0,kg,Local Poultry Shop,chicken,Chicken Boneless,بون لیس مرغی,Meat & Poultry,2026-12-20
+chicken qeema,1050,262.5,kg,Local Poultry Shop,qeema,Chicken Mince (Keema),چکن قیمہ,Meat & Poultry,2026-12-20
+beef,1400,350.0,kg,Local Butcher / Mandi,chicken,Beef (with bone),گائے کا گوشت,Meat & Poultry,2026-12-20
+beef boneless,1800,450.0,kg,Local Butcher,beef,Beef Boneless,بون لیس بیف,Meat & Poultry,2026-12-20
+qeema,1600,400.0,kg,Local Butcher,chicken qeema,Beef Mince (Keema),بیف قیمہ,Meat & Poultry,2026-12-20
+mutton,2200,550.0,kg,Local Butcher,beef,Mutton (with bone),بکرے کا گوشت,Meat & Poultry,2026-12-20
+mutton qeema,2400,600.0,kg,Local Butcher,qeema,Mutton Mince (Keema),مٹن قیمہ,Meat & Poultry,2026-12-20
+mutton champ,2400,600.0,kg,Local Butcher,mutton,Mutton Chops (Champ),مٹن چانپ,Meat & Poultry,2026-12-20
+paya,1200,300.0,kg,Local Butcher,beef,Beef Trotters (Paya),پائے,Meat & Poultry,2026-12-20
+kaleji,1600,400.0,kg,Local Butcher,chicken,Liver (Kaleji),کلیجی,Meat & Poultry,2026-12-20
+fish,950,237.5,kg,Local Fish Market,chicken,Fish (Rohu/Trout),مچھلی,Seafood,2026-12-20
+prawns,2200,550.0,kg,Fish Harbour / Market,fish,Prawns (Jheenga),جھینگا,Seafood,2026-12-20
+egg,320,80.0,dozen,Local General Store,chana,Eggs,انڈے,Meat & Poultry,2026-12-20
+dumba fat,1800,450.0,kg,Local Butcher (KP/Baloch),ghee,Lamb Tail Fat (Chakki/Dum),دنبی چربی,Meat & Poultry,2026-12-20
+milk,270,67.5,litre,Local Dairy Shop,dahi,Fresh Milk (Doodh),دودھ,Dairy,2026-12-20
+dahi,310,77.5,kg,Local Dairy Shop,milk,Yogurt (Dahi),دہی,Dairy,2026-12-20
+cream,1400,350.0,kg,Local Dairy / Mart,milk,Fresh Cream (Balai),بالائی / کریم,Dairy,2026-12-20
+butter,1800,450.0,kg,Local Dairy / Mart,ghee,Butter (Makhan),مکھن,Dairy,2026-12-20
+ghee,570,142.5,kg,Utility Store / Kiryana,oil,Ghee / Desi Ghee,گھی,Fats & Oils,2026-12-20
+oil,590,147.5,litre,Kiryana / Mart,ghee,Cooking Oil,کوکنگ آئل,Fats & Oils,2026-12-20
+paneer,1600,400.0,kg,Local Dairy,aloo,Cottage Cheese (Paneer),پنیر,Dairy,2026-12-20
+khoya,1400,350.0,kg,Sweet Shop / Dairy,milk,Khoya (Mawa),کھویا,Dairy,2026-12-20
+chawal,360,90.0,kg,Kiryana / Utility Store,atta,Basmati Rice,باسمتی چاول,Grains & Rice,2026-12-20
+sela chawal,340,85.0,kg,Kiryana / Mandi,chawal,Sela Rice,سیلا چاول,Grains & Rice,2026-12-20
+atta,190,47.5,kg,Chakki / Utility Store,maida,Wheat Flour (Atta),آٹا,Grains & Rice,2026-12-20
+maida,240,60.0,kg,Kiryana / Mart,atta,All-Purpose Flour (Maida),میدہ,Grains & Rice,2026-12-20
+besan,320,80.0,kg,Kiryana / Mart,atta,Gram Flour (Besan),بیسن,Grains & Rice,2026-12-20
+suji,260,65.0,kg,Kiryana / Mart,atta,Semolina (Suji),سوجی,Grains & Rice,2026-12-20
+makai atta,220,55.0,kg,Chakki / Kiryana,atta,Maize Flour (Makai Atta),مکئی کا آٹا,Grains & Rice,2026-12-20
+seviyan,350,87.5,kg,Kiryana / Mart,suji,Vermicelli (Seviyan),سویاں,Grains & Rice,2026-12-20
+barley,390,97.5,kg,Kiryana / Mart,dalia,Barley (Jau),جو,Grains & Rice,2026-12-20
+dalia,280,70.0,kg,Kiryana / Mart,suji,Broken Wheat (Dalia),دلیہ,Grains & Rice,2026-12-20
+naan,30,30.0,piece,Local Tandoor,roti,Tandoori Naan,نان,Grains & Rice,2026-12-20
+roti,20,20.0,piece,Homemade / Tandoor,naan,Whole Wheat Roti,روٹی,Grains & Rice,2026-12-20
+bread,180,180.0,loaf,Local Bakery,roti,White Bread Slices,ڈبل روٹی,Grains & Rice,2026-12-20
+paratha,60,60.0,piece,Local Dhaba / Homemade,roti,Paratha,پراٹھا,Grains & Rice,2026-12-20
+murmura,300,75.0,kg,Kiryana,makai atta,Puffed Rice (Murmura),مرمرا,Grains & Rice,2026-12-20
+daal chana,300,75.0,kg,Kiryana / Mandi,daal moong,Chana Dal (Split Bengal Gram),چنا دال,Pulses & Legumes,2026-12-20
+daal moong,320,80.0,kg,Kiryana / Mandi,daal masoor,Moong Dal (Yellow Lentil),مونگ دال,Pulses & Legumes,2026-12-20
+daal masoor,250,62.5,kg,Kiryana / Mandi,daal moong,Masoor Dal (Red Lentil),مسور دال,Pulses & Legumes,2026-12-20
+daal mash,470,117.5,kg,Kiryana / Mandi,daal chana,Mash Dal (Urad/White Lentil),ماش دال,Pulses & Legumes,2026-12-20
+daal masoor sabut,300,75.0,kg,Kiryana / Mandi,daal masoor,Sabut Masoor (Black Lentil),ثابت مسور,Pulses & Legumes,2026-12-20
+chana,360,90.0,kg,Kiryana / Mandi,kala chana,White Chickpeas (Safed Chana),سفید چنے,Pulses & Legumes,2026-12-20
+kala chana,330,82.5,kg,Kiryana / Mandi,chana,Black Chickpeas (Kala Chana),کالے چنے,Pulses & Legumes,2026-12-20
+lobia,420,105.0,kg,Kiryana / Mandi,chana,Red Kidney Beans (Lobhia),سرخ لوبیا,Pulses & Legumes,2026-12-20
+safed lobia,400,100.0,kg,Kiryana / Mandi,lobia,White Beans (Safed Lobhia),سفید لوبیا,Pulses & Legumes,2026-12-20
+pyaz,110,27.5,kg,Local Sabzi Mandi,band gobi,Onion (Pyaz),پیاز,Vegetables,2026-12-20
+tamatar,120,30.0,kg,Local Sabzi Mandi,dahi,Tomato (Tamatar),ٹماٹر,Vegetables,2026-12-20
+aloo,70,17.5,kg,Local Sabzi Mandi,shakarkandi,Potato (Aloo),آلو,Vegetables,2026-12-20
+lehsan,600,150.0,kg,Local Sabzi Mandi,adrak,Garlic (Lehsan),لہسن,Vegetables,2026-12-20
+adrak,700,175.0,kg,Local Sabzi Mandi,lehsan,Ginger (Adrak),ادرک,Vegetables,2026-12-20
+mirch,280,70.0,kg,Local Sabzi Mandi,lal mirch,Green Chili (Hari Mirch),ہری مرچ,Vegetables,2026-12-20
+dhania,50,50.0,bundle,Local Sabzi Mandi,pudina,Fresh Coriander (Dhania),ہرا دھنیا,Herbs,2026-12-20
+pudina,40,40.0,bundle,Local Sabzi Mandi,dhania,Fresh Mint (Pudina),پودینہ,Herbs,2026-12-20
+palak,120,30.0,kg,Local Sabzi Mandi,saag,Spinach (Palak),پالک,Vegetables,2026-12-20
+saag,130,32.5,kg,Local Sabzi Mandi,palak,Mustard Greens (Sarson Saag),سرسوں کا ساگ,Vegetables,2026-12-20
+bhindi,260,65.0,kg,Local Sabzi Mandi,lauki,Okra (Bhindi),بھنڈی,Vegetables,2026-12-20
+baingan,180,45.0,kg,Local Sabzi Mandi,lauki,Eggplant (Baingan),بینگن,Vegetables,2026-12-20
+gobi,150,37.5,kg,Local Sabzi Mandi,band gobi,Cauliflower (Phool Gobhi),پھول گوبھی,Vegetables,2026-12-20
+band gobi,120,30.0,kg,Local Sabzi Mandi,gobi,Cabbage (Band Gobhi),بند گوبھی,Vegetables,2026-12-20
+matar,220,55.0,kg,Local Sabzi Mandi,chana,Green Peas (Matar),مٹر,Vegetables,2026-12-20
+carrot,100,25.0,kg,Local Sabzi Mandi,shaljam,Carrot (Gajar),گاجر,Vegetables,2026-12-20
+shaljam,90,22.5,kg,Local Sabzi Mandi,carrot,Turnip (Shaljam),شلجم,Vegetables,2026-12-20
+mooli,70,17.5,kg,Local Sabzi Mandi,shaljam,Radish (Mooli),مولی,Vegetables,2026-12-20
+karela,300,75.0,kg,Local Sabzi Mandi,bhindi,Bitter Gourd (Karela),کریلا,Vegetables,2026-12-20
+lauki,240,60.0,kg,Local Sabzi Mandi,tinda,Bottle Gourd (Lauki/Kaddu),لوکی / کدو,Vegetables,2026-12-20
+tinda,240,60.0,kg,Local Sabzi Mandi,lauki,Apple Gourd (Tinda),ٹنڈے,Vegetables,2026-12-20
+arvi,250,62.5,kg,Local Sabzi Mandi,aloo,Taro Root (Arvi),اروی,Vegetables,2026-12-20
+capsicum,280,70.0,kg,Local Sabzi Mandi,mirch,Bell Pepper (Shimla Mirch),شملہ مرچ,Vegetables,2026-12-20
+cucumber,140,35.0,kg,Local Sabzi Mandi,mooli,Cucumber (Kheera),کھیرا,Vegetables,2026-12-20
+lemon,300,75.0,kg,Local Sabzi Mandi,imli,Lemon (Nimbu),لیموں,Fruits,2026-12-20
+methi,60,60.0,bundle,Local Sabzi Mandi,palak,Fenugreek Leaves (Methi),میتھی,Vegetables,2026-12-20
+shakarkandi,140,35.0,kg,Local Sabzi Mandi,aloo,Sweet Potato (Shakarkandi),شکر قندی,Vegetables,2026-12-20
+bhee,350,87.5,kg,Sindhi/Local Market,arvi,Lotus Stem (Bhee/Kamal Kakri),کمل ککڑی / بھے,Vegetables,2026-12-20
+keri,220,55.0,kg,Local Fruit Mandi,imli,Raw Mango (Keri),کیری,Fruits,2026-12-20
+mango,300,75.0,kg,Local Fruit Mandi,banana,Mango (Aam),آم,Fruits,2026-12-20
+banana,200,50.0,dozen,Local Fruit Mandi,apple,Banana (Kela),کیلا,Fruits,2026-12-20
+apple,320,80.0,kg,Local Fruit Mandi,banana,Apple (Seb),سیب,Fruits,2026-12-20
+khajoor,700,175.0,kg,Kiryana / Mart,gur,Dates (Khajoor),کھجور,Fruits,2026-12-20
+kishmish,1600,400.0,kg,Dry Fruit Shop,khajoor,Raisins (Kishmish),کشمش,Dry Fruits,2026-12-20
+badam,3200,800.0,kg,Dry Fruit Shop,mungphali,Almonds (Badam),بادام,Dry Fruits,2026-12-20
+pista,4200,1050.0,kg,Dry Fruit Shop,badam,Pistachios (Pista),پستہ,Dry Fruits,2026-12-20
+akhrot,2200,550.0,kg,Dry Fruit Shop,badam,Walnuts (Akhrot),اخروٹ,Dry Fruits,2026-12-20
+mungphali,650,162.5,kg,Dry Fruit / Kiryana,badam,Peanuts (Mungphali),مونگ پھلی,Dry Fruits,2026-12-20
+khopra,1100,275.0,kg,Kiryana / Mart,badam,Coconut (Khopra),ناریل / کھوپرا,Dry Fruits,2026-12-20
+khubani,1400,350.0,kg,GB/Dry Fruit Shop,khajoor,Dried Apricot (Khubani),خشک خوبانی,Dry Fruits,2026-12-20
+salt,65,16.25,kg,Kiryana / Mart,salt,Salt (Namak),نمک,Spices,2026-12-20
+lal mirch,1200,300.0,kg,Kiryana / Spice Shop,kali mirch,Red Chili Powder (Lal Mirch),لال مرچ,Spices,2026-12-20
+haldi,1100,275.0,kg,Kiryana / Spice Shop,haldi,Turmeric (Haldi),ہلدی,Spices,2026-12-20
+dhania powder,950,237.5,kg,Kiryana / Spice Shop,zeera,Coriander Powder (Dhania),پسا دھنیا,Spices,2026-12-20
+zeera,2400,600.0,kg,Kiryana / Spice Shop,dhania powder,Cumin Seeds (Zeera),زیرہ,Spices,2026-12-20
+garam masala,2200,550.0,kg,Kiryana / Spice Shop,zeera,Garam Masala,گرم مصالحہ,Spices,2026-12-20
+kali mirch,3200,800.0,kg,Kiryana / Spice Shop,lal mirch,Black Pepper (Kali Mirch),کالی مرچ,Spices,2026-12-20
+elaichi,8500,2125.0,kg,Spice Shop,darchini,Green Cardamom (Sabz Elaichi),سبز الائچی,Spices,2026-12-20
+darchini,2800,700.0,kg,Spice Shop,elaichi,Cinnamon (Darchini),دار چینی,Spices,2026-12-20
+laung,4200,1050.0,kg,Spice Shop,kali mirch,Cloves (Laung),لونگ,Spices,2026-12-20
+biryani masala,1800,450.0,kg,Kiryana / Branded,garam masala,Biryani Masala,بریانی مصالحہ,Spices,2026-12-20
+chaat masala,1500,375.0,kg,Kiryana / Branded,zeera,Chaat Masala,چاٹ مصالحہ,Spices,2026-12-20
+imli,650,162.5,kg,Kiryana / Mart,lemon,Tamarind (Imli),املی,Pantry,2026-12-20
+aloo bukhara,1800,450.0,kg,Kiryana / Dry Fruit,imli,Dried Plum (Aloo Bukhara),آلو بخارہ,Pantry,2026-12-20
+sugar,150,37.5,kg,Kiryana / Utility Store,gur,Sugar (Cheeni),چینی,Sweeteners,2026-12-20
+gur,220,55.0,kg,Kiryana / Mandi,sugar,Jaggery (Gur),گڑ,Sweeteners,2026-12-20
+patti,1900,475.0,kg,Kiryana / Mart,qahwa,Black Tea Leaves (Patti),چائے کی پتی,Pantry,2026-12-20
+qahwa,2800,700.0,kg,Kiryana / Spice Shop,patti,Green Tea (Kashmiri Chai/Qahwa),قہوہ / سبز چائے,Pantry,2026-12-20
+arq gulab,400,100.0,litre,Kiryana / Mart,elaichi,Rose Water (Arq-e-Gulab),عرق گلاب,Pantry,2026-12-20
+saffron,400000,100000.0,kg,Spice Shop,haldi,Saffron (Zafran),زعفران,Spices,2026-12-20
+water,0,0.0,litre,Tap / Filter,water,Water (Pani),پانی,Pantry,2026-12-20
