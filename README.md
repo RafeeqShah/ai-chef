@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/image_2026-12-20_231211653.png" alt="AI Chef logo" width="800">
+
 # 🍳 AI Chef
 
 ### *Show me your kitchen or fridge, and I will cook something for you!*
