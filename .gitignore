@@ -1,0 +1,10 @@
+# Never upload keys
+.streamlit/secrets.toml
+.env
+# Python and Colab leftovers
+__pycache__/
+*.pyc
+streamlit.log
+tunnel.log
+cloudflared
+.ipynb_checkpoints/
