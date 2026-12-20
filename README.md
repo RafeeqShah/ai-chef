@@ -1,11 +1,15 @@
 # 🍳 AI Chef
 
 *Show me your kitchen or fridge, and I will cook something for you!*
+*Your Ingredients. Your Budget. Your Taste. Your Personal Chef.*
 
-AI Chef is a Streamlit app made for an agentic AI hackathon. You take a photo of your fridge (or type or speak your ingredients in Urdu, Roman Urdu or English), and a team of AI steps suggests real Pakistani dishes, writes the recipe, checks it, and gives a shopping list with an estimated cost.
+AI Chef is a Streamlit web app built for the Agentic AI Course Hackathon (December 2026). Upload a fridge photo—or type or speak in Urdu, Roman Urdu, Hindi script, or English—and the app identifies ingredients, suggests real Pakistani dishes, generates recipes with local measures (`pao`, `katori`, `chamach`, `kg`), cross-checks them, and calculates shopping costs and estimated nutrition in Python.
+
+**Live App:** 'https://ai-chef-hgqzzyyc7dz6k928dmlezk.streamlit.app'
+**Repository:** 'https://github.com/RafeeqShah/ai-chef'
 
 ## What it does
-- **Fridge photo, typing or voice:** a vision model finds the ingredients.
+- **Multimodal input:** Fridge/ingredient photo detection (with optional Gemini second pass), comma/conjunction text parsing, voice input, and categorized drawers (`veg`, `meat`, `daal`, `basic`, `other`) with per-item quantities and units.
 - **Two layouts:** step by step (one question per screen) or everything on one page.
 - **Auto mode:** say everything once and the app picks all the steps.
 - **Choices:** meal type, region, food goal, people, language, allergies, budget.
@@ -18,9 +22,9 @@ AI Chef is a Streamlit app made for an agentic AI hackathon. You take a photo of
 | Task | First choice | Backup |
 |---|---|---|
 | Read photo | Groq `qwen/qwen3.8-27b` | Gemini |
-| Write recipe | Groq `openai/gpt-oss-120b` | Gemini |
-| Voice to text | Groq `whisper-large-v3-turbo` | none |
-| Double-check | Gemini `gemini-3.5-flash-lite` | Groq |
+| Recipe & dish ideas | Groq `openai/gpt-oss-120b` | Gemini |
+| Speech to text | Groq `whisper-large-v3-turbo` | none |
+| Recipe cross-check | Gemini `gemini-3.5-flash-lite` | Groq |
 
 Model names are in one place at the top of `app.py` (the SETTINGS block). If a name stops working, check your Groq and Gemini consoles and change it there.
 
