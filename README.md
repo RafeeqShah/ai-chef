@@ -126,4 +126,4 @@ Built for the **Agentic AI Course Hackathon (December 2026)** by:
 * **[Sayyed Muhammad Rafeeq Shah](https://github.com/RafeeqShah)**
 * **[Kaleemullah](https://github.com/Kaleemgamer90)**
 * **[Momna Asghar](https://github.com/Momna-Asghar)**
-* **Muhammad Bilawal**
+* **[Muhammad Bilawal](https://github.com/MuhammadBilawal123)**
