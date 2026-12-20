@@ -123,7 +123,7 @@ No keys handy? Open the sidebar and click **Load saved demo recipe** to test the
 
 Built for the **Agentic AI Course Hackathon (December 2026)** by:
 
-* **Sayyed Muhammad Rafeeq Shah**
-* **Kaleemullah**
-* **Momna Asghar**
+* **[Sayyed Muhammad Rafeeq Shah](https://github.com/RafeeqShah)**
+* **[Kaleemullah](https://github.com/Kaleemgamer90)**
+* **[Momna Asghar](https://github.com/Momna-Asghar)**
 * **Muhammad Bilawal**
