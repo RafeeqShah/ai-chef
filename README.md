@@ -18,6 +18,8 @@
 
 Built for the **Agentic AI Course Hackathon (December 2026)**.
 
+**Live app:** [http://ai-chef-hgqzzyyc7dz6k928dmlezk.streamlit.app/](http://ai-chef-hgqzzyyc7dz6k928dmlezk.streamlit.app/)
+
 ## The Problem
 
 Most people decide what to cook by looking into the fridge and guessing. Recipe apps assume you already know the dish, use foreign measures and ingredients, and ignore your budget. AI Chef starts from what you actually have, speaks your language and your measures, and stays inside your budget.
