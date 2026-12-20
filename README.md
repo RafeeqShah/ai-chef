@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/image_2026-12-20_231211653.png" alt="AI Chef logo" width="800">
+<img src="assets/logo.svg" alt="AI Chef logo" width="800">
 
 # 🍳 AI Chef
 
